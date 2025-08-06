@@ -1,0 +1,23 @@
+@host=http://127.0.0.1:50114
+
+### Create Employee
+POST {{host}}/api/employee
+Content-Type: application/json
+
+{
+  "birthDate": "2002-03-18",
+  "firstName": "reskha",
+  "lastName": "somas",
+  "gender": "FEMALE",
+  "hireDate": "2023-01-01"
+}
+
+### Get All Employees
+GET {{host}}/api/employee
+Content-Type: application/json
+
+### Get Employee by ID
+GET {{host}}/api/employee/5
+
+### Delete Employee by ID
+DELETE {{host}}/api/employee/4
